@@ -30,15 +30,15 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
       - name: Run Redis cluster
-        uses: vishnudxb/redis-cluster@1.0.9
+        uses: vishnudxb/redis-cluster@1.10.0
         with:
           master1-port: 30001
           master2-port: 30002
